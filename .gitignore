@@ -1,0 +1,23 @@
+# Virtual environments
+env/
+myenv/
+venv/
+ENV/
+.env
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django media files and database
+db.sqlite3
+media/
+*.log
+
+# IDE specific files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
